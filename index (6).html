@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Насколько легко фастфуду раскрутить вас на лишние 300 ₽?</title>
+<meta name="description" content="5 вопросов за 40–60 секунд: узнайте свой профиль покупателя и получите шпаргалку из 3 фильтров против комбо-ловушек.">
+<meta property="og:title" content="Насколько легко фастфуду раскрутить вас на лишние 300 ₽?">
+<meta property="og:description" content="Тест из 5 вопросов за 40–60 секунд. Профиль покупателя + шпаргалка из 3 фильтров.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- ═══ ЭКРАН 1 · ПРИВЕТСТВИЕ ═══ -->
+  <section id="screen-welcome" class="screen active">
+    <div class="card welcome-card">
+      <div class="badge-row">
+        <span class="chip chip-ketchup">🍔 Тест · 5 вопросов</span>
+        <span class="chip chip-mustard">⏱ 40–60 секунд</span>
+      </div>
+      <h1 class="title">Насколько легко фастфуду раскрутить вас на&nbsp;лишние <span class="accent">300&nbsp;₽</span>?</h1>
+      <p class="subtitle">Ситуативный тест про комбо-наборы, киоски и «выгодные» допы.</p>
+      <div class="perks">
+        <div class="perk"><span class="perk-ico">🎯</span><span>Профиль покупателя — от «Непробиваемого стратега» до «Идеального клиента алгоритма»</span></div>
+        <div class="perk"><span class="perk-ico">🧾</span><span>Шпаргалка из 3 фильтров, которая экономит ~300 ₽ на каждом заказе</span></div>
+      </div>
+      <button id="btn-start" class="btn btn-primary">Начать тест</button>
+      <p class="hint">Без регистрации и ввода данных — результаты остаются на вашем устройстве</p>
+    </div>
+  </section>
+
+  <!-- ═══ ЭКРАН 2 · ВОПРОСЫ ═══ -->
+  <section id="screen-quiz" class="screen">
+    <div class="progress-head">
+      <span id="progress-label" class="progress-label">Вопрос 1 из 5</span>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="1">
+        <div id="progress-fill" class="progress-fill" style="width:20%"></div>
+      </div>
+    </div>
+    <div class="card quiz-card">
+      <h2 id="question-text" class="question">—</h2>
+      <div id="answers" class="answers"></div>
+    </div>
+    <p class="quiz-foot">Отвечайте честно — так профиль будет точнее</p>
+  </section>
+
+  <!-- ═══ ЭКРАН 3 · ПОДСЧЁТ ═══ -->
+  <section id="screen-loading" class="screen">
+    <div class="card loading-card">
+      <h2 class="loading-title">Считаем ваш чек…</h2>
+      <p class="loading-sub">клиент добрался до кассы</p>
+      <div class="runner-track">
+        <div class="runner-line"></div>
+        <div id="runner-burger" class="runner-burger">🍔</div>
+      </div>
+      <div id="loading-percent" class="loading-percent">0%</div>
+    </div>
+    <div id="explosion" class="explosion" aria-hidden="true"></div>
+  </section>
+
+  <!-- ═══ ЭКРАН 4 · РЕЗУЛЬТАТ ═══ -->
+  <section id="screen-result" class="screen">
+    <div class="card result-card">
+      <div id="result-badge" class="result-badge">Профиль</div>
+      <div class="score-line"><span id="score-value" class="score-value">0</span><span class="score-total">/ 10 баллов</span></div>
+      <h2 id="profile-title" class="profile-title">—</h2>
+      <p id="profile-desc" class="profile-desc">—</p>
+
+      <div class="cheat">
+        <div class="cheat-head">🧾 Ваша шпаргалка — 3 фильтра от лишних ₽</div>
+        <div class="cheat-item">
+          <span class="cheat-num">1</span>
+          <div><b>Заказ до экрана</b><span>Решите, что хотите съесть, до открытия приложения или подхода к киоску; начните с одной базовой позиции.</span></div>
+        </div>
+        <div class="cheat-item">
+          <span class="cheat-num">2</span>
+          <div><b>Проверка итога, а не «+59 ₽»</b><span>Сверяйте финальную сумму в корзине со своим лимитом, а не мелкие прибавки в карточках.</span></div>
+        </div>
+        <div class="cheat-item">
+          <span class="cheat-num">3</span>
+          <div><b>Авто-отказ от допов</b><span>На всплывающем экране «Добавьте к заказу» по умолчанию нажимайте «Нет, спасибо».</span></div>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button id="btn-copy" class="btn btn-secondary">📋 Скопировать результат</button>
+        <button id="btn-restart" class="btn btn-primary">↻ Пройти ещё раз</button>
+      </div>
+      <p class="hint">Покажите шпаргалку другу перед его следующим заказом — и сравните чеки</p>
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
